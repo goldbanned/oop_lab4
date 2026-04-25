@@ -1,3 +1,4 @@
+#laba4
 import sys
 import math
 from abc import ABC, abstractmethod
